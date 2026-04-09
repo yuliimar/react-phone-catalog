@@ -1,0 +1,12 @@
+{
+  "extends": "@mate-academy/students-ts-config",
+  "include": ["src"],
+  "compilerOptions": {
+    "sourceMap": false,
+    "types": ["node", "cypress"],
+    "baseUrl": ".",
+    "paths": {
+      "@modules/*": ["src/modules/*"]
+    }
+  }
+}
