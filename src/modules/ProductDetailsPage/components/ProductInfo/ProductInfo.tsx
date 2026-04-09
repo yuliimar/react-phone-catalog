@@ -219,8 +219,8 @@ export const ProductInfo: React.FC<Props> = ({ product, showDiscount }) => {
           <img
             src={
               isInFavorites
-                ? '/react_phone-catalog/img/icons/icon-red-heart.png'
-                : '/react_phone-catalog/img/icons/heart.png'
+                ? '/react-phone-catalog/img/icons/icon-red-heart.png'
+                : '/react-phone-catalog/img/icons/heart.png'
             }
             alt="Heart"
           />

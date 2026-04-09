@@ -1,6 +1,6 @@
 import { Product, RawProduct } from '../types';
 
-const API_BASE = '/react_phone-catalog/api';
+const API_BASE = '/react-phone-catalog/api';
 
 export const api = {
   async getProducts(): Promise<Product[]> {
